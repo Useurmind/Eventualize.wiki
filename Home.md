@@ -1,6 +1,6 @@
 Welcome to the Eventualize wiki!
 
-#Immediate Goals
+# Immediate Goals
 
 - Snapshoting
 - Conflict resolution
