@@ -7,6 +7,9 @@ Welcome to the Eventualize wiki!
   - Load from old snapshots
 - Conflict resolution
 - Simpler Configuration
+- Materialization
+  - Progress for different materializers must be saved
+  - When materializing stuff the materialization process must be indempotent
 
 # Materialization
 
