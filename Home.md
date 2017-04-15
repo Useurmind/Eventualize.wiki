@@ -3,8 +3,8 @@ Welcome to the Eventualize wiki!
 # Immediate Goals
 
 - Snapshoting
--- Snapshot intervals
--- Load from old snapshots
+  - Snapshot intervals
+  - Load from old snapshots
 - Conflict resolution
 - Simpler Configuration
 
