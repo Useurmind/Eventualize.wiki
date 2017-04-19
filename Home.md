@@ -4,7 +4,7 @@ Welcome to the Eventualize wiki!
 
 - Snapshoting
   - Snapshot intervals
-  - Load from old snapshots
+  - Load from old snapshots (this can not be supported very good by EventStore)
 - Conflict resolution
 - Simpler Configuration
 - Materialization
