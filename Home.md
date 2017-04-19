@@ -10,6 +10,7 @@ Welcome to the Eventualize wiki!
 - Materialization
   - Progress for different materializers must be saved
   - When materializing stuff the materialization process must be indempotent
+- Think about upgrades of snapshot types and event types over lifetime.
 
 # Materialization
 
